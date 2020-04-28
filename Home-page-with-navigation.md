@@ -83,10 +83,12 @@ need info about organisation:
 }
 ```
 and array of users:
+```
 {
    id:string;
    title:string;
 }
+```
 
 way to create user
 
