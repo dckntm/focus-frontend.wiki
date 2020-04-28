@@ -20,10 +20,10 @@ data that netted from server
 ```
 {
      id: string;
-     title: string;
+     organization-title: string;
      reports:[{
          id: string;
-         title: string;
+         report-title: string;
          deadline: boolean;
          }   
      ]
@@ -40,7 +40,7 @@ waited data(array):
 ```
 {
    id: string;
-   title: string;
+   timetable-title: string;
 }
 
 ```
@@ -59,7 +59,7 @@ needed data(array):
 ```
 {
    id: string;
-   title:string;
+   organization-title:string;
 }
 ```
 
@@ -77,7 +77,7 @@ need info about organisation:
 ```
 {
    id:string;
-   title:string;
+   organization-title:string;
    phone:num;
    adress:string;
 }
@@ -86,7 +86,7 @@ and array of users:
 ```
 {
    id:string;
-   title:string;
+   username:string;
 }
 ```
 
