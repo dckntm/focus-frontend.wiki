@@ -16,19 +16,52 @@ way to
 * Report
 * Timetables
 
+data that netted from server
+```
+{
+     id: string;
+     title: string;
+     reports:[{
+         id: string;
+         title: string;
+         deadline: boolean;
+         }   
+     ]
+ }
+```
+
 ## Create report
 path: '/create-report'
 
 ## Timetables
 path: '/timetables'
 
+waited data(array):
+```
+{
+   id: string;
+   title: string;
+}
+
+```
+
 way: create timetable
 
 ## Report
 path: '/report + id'
 
+need the same data as sending from creating report
+
 ## Organisations
 path: '/organisations'
+
+needed data(array):
+```
+{
+   id: string;
+   title:string;
+}
+```
 
 way to
 * Create organizations 
@@ -39,6 +72,21 @@ path: '/create-organisation'
 
 ## Organisation settings
 path: '/organisation-settings + id'
+
+need info about organisation:
+```
+{
+   id:string;
+   title:string;
+   phone:num;
+   adress:string;
+}
+```
+and array of users:
+{
+   id:string;
+   title:string;
+}
 
 way to create user
 
